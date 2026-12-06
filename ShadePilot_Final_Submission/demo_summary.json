@@ -1,0 +1,12 @@
+{
+  "prototype_type": "synthetic demonstration; not client data",
+  "seed": 17,
+  "calibration_samples": 120,
+  "held_out_synthetic_jobs": 80,
+  "metric": "CIE76 Euclidean Lab distance for simplicity; production metric and tolerance must be agreed with QC",
+  "mean_before_deltaE76": 3.068,
+  "mean_after_deltaE76_all_jobs": 1.419,
+  "recommendation_coverage": 0.975,
+  "mean_after_deltaE76_recommended_jobs": 1.372,
+  "warning": "Synthetic model only. No real printer, glaze, kiln, tile, instrument or production data. Never apply outputs to production."
+}
